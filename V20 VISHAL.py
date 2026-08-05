@@ -1102,7 +1102,7 @@ def save_html(signals_list: list, filename: str) -> None:
     const signals = __SIGNALS_JSON__;
     
     // Password protection logic
-    const CORRECT_HASH = "83cf1727de5fd6520f9e9675b2bf095b0376c7e36e690e937d3f3b8486dc2b58"; // Hash of "raosahab"
+    const CORRECT_HASH = "3d59f7548e1af2151b64135003ce63c0a484c26b9b8b166a7b1c1805ec34b00a"; // Hash of "facebook"
 
     async function sha256(message) {
       const msgBuffer = new TextEncoder().encode(message);
@@ -1129,7 +1129,7 @@ def save_html(signals_list: list, filename: str) -> None:
         }
       } catch (e) {
         console.error("SHA-256 error, using fallback plain text check", e);
-        if (input === "raosahab") {
+        if (input === "facebook") {
           localStorage.setItem("v20_unlocked", "true");
           document.getElementById("passwordOverlay").style.display = "none";
           document.getElementById("appContent").style.display = "block";
